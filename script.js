@@ -12,7 +12,7 @@ function setup() {
   createCanvas(400, 400);
   background(220);
 
-  interval = setInterval(drawBlock, 200);
+  interval = setInterval(drawBlock, 50);
 
   resetButton = createButton("Reset square");
   resetButton.class("reset-btn");
@@ -28,7 +28,7 @@ function drawSquare(xPos, yPos, r, g, b) {
 function drawBlock() {
   drawSquare(x, y, r, g, b);
 
-  y += size;
+  y += 2;
 
   if (y >= height) {
     y = 0;
